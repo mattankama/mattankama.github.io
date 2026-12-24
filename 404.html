@@ -6,6 +6,8 @@
         // Rattlesnake's pages lived at these addresses until October 2026. A bookmark,
         // or the app left open across the move, lands here: send it to the same page
         // at its new address, ?id= and all. Do not remove this: see README.md.
+        // The SAT Regression Trainer's address changed in December 2026, when its
+        // repository was renamed. GitHub Pages does not redirect the old one.
         (function () {
             var moved = {
                 "/progress": "/rattlesnake/progress",
@@ -13,7 +15,9 @@
                 "/routine": "/rattlesnake/routine/",
                 "/routine/": "/rattlesnake/routine/",
                 "/session": "/rattlesnake/session/",
-                "/session/": "/rattlesnake/session/"
+                "/session/": "/rattlesnake/session/",
+                "/DesmosRegressionTrainerExpanded": "/desmos-regression-trainer-expanded/",
+                "/DesmosRegressionTrainerExpanded/": "/desmos-regression-trainer-expanded/"
             };
             var to = moved[location.pathname];
             if (to) location.replace(to + location.search);
